@@ -6,7 +6,7 @@
 # customregion = "us-east-2"
 customhost = "employee.c7ak6iu4kb7l.ap-south-1.rds.amazonaws.com"
 customuser = "Gajanan"
-custompass = "Gajanan1432"
+custompass = "***********"
 customdb = "employee"
 custombucket = "addemployee212"
 customregion = "ap-south-1"
